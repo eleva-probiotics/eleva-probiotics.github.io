@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "skipLibCheck": true,
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ESNext",
+    "maxNodeModuleJsDepth": 0,
+    "strict": false,
+    "alwaysStrict": true,
+    "noEmit": true
+  },
+  "exclude": ["node_modules", "_site"]
+}

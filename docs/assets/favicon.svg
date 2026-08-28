@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Eleva</title>
+  <rect width="64" height="64" rx="12" fill="#101110"/>
+  <path d="M11 40h15l7-16 7 16h13M18 32h12M24 24h10" fill="none" stroke="#c7a66e" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M39 18l-8 18" fill="none" stroke="#c7a66e" stroke-width="4" stroke-linecap="square"/>
+</svg>
