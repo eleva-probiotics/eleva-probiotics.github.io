@@ -10,6 +10,7 @@ Eleva is a static Italian-language institutional website for a company specialis
 - Keep the site static, self-hosted, cookie-free, tracking-free, and free of external runtime dependencies.
 - Preserve the Eleva visual language: dark ink, warm gold, mineral paper, editorial typography, and restrained motion.
 - Claims about probiotics must remain evidence-aware and non-medical. Do not promise universal performance gains, disease treatment, or anti-doping guarantees beyond documented product testing.
+- For visible product language, avoid claims about performance, muscle recovery, fatigue, inflammation, immunity, sleep, or stress unless an approved source explicitly supports the exact wording. Prefer cautious, evidence-aware language about intestinal function, microbiota balance, and digestive comfort; do not turn a scientific rationale into a consumer guarantee.
 - Keep visible text in Italian unless a future content decision explicitly introduces another locale.
 - Use the supplied logo as `src/assets/eleva-logo.png` and preserve intrinsic dimensions/aspect ratio.
 - Keep the footer as a compact three-column institutional block: Eleva identity and tagline, internal section links, and concise company/product metadata. Do not invent legal registration details or contact data.
